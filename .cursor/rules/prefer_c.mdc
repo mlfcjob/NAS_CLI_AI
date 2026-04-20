@@ -1,0 +1,9 @@
+---
+description: Prefer C/C++ for implementation tasks
+alwaysApply: true
+---
+
+# Prefer C/C++ Implementation
+
+- 在进行编程实现时，优先选择 C 或 C++。
+- 若任务天然更适合其他语言（例如平台限制、既有技术栈强约束），先说明原因，再采用替代语言。
