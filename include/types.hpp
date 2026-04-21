@@ -17,6 +17,7 @@ struct ConnectionProfile {
     std::string username;
     std::string password;
     std::string remote_root;
+    bool save_password {false};
 };
 
 inline std::string protocolToString(ProtocolType protocol) {

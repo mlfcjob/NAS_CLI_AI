@@ -1,0 +1,8 @@
+/build/
+/build-mingw/
+/data/
+/logs/
+*.user
+*.suo
+.vs/
+CMakeUserPresets.json
